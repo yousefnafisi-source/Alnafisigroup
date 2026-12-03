@@ -1,0 +1,32 @@
+{
+ "name": "ميدان المعلومات",
+ "short_name": "ميدان المعلومات",
+ "description": "مسابقات للعائلة والأصدقاء من مجموعة عادل النفيسي وعائلته الترفيهية",
+ "lang": "ar",
+ "dir": "rtl",
+ "start_url": "index.html",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#140D08",
+ "theme_color": "#21140C",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

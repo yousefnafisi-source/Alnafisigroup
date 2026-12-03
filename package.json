@@ -1,0 +1,9 @@
+{
+  "name": "midan-almaloumat",
+  "description": "ميدان المعلومات: مجموعة عادل النفيسي وعائلته الترفيهية",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@netlify/blobs": "^11.0.0"
+  }
+}
