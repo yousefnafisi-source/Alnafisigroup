@@ -6,7 +6,7 @@ import { getStore } from "@netlify/blobs";
 import crypto from "node:crypto";
 
 const APP = "ميدان المعلومات";
-const KINDS = /^(aw[123]|rq[1-6]|his|ksa|brd|fb|g(0[1-9]|[12][0-9]|30)|fm[1-5])$/;
+const KINDS = /^(aw[123]|rq[1-6]|his|ksa|brd|fb|g(0[1-9]|[12][0-9]|30)|fm[1-5]|sp[1-9])$/;
 const json = (o, status = 200) =>
   new Response(JSON.stringify(o), {
     status,
