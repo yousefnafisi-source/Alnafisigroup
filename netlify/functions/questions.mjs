@@ -22,7 +22,7 @@ const str = (v, max) => typeof v === "string" && v.trim().length > 0 && v.length
 const item = (o) =>
   o && typeof o === "object" && KINDS.test(o.k) && [1, 2, 3].includes(+o.d) && str(o.q, 400) && str(o.a, 200) &&
   Array.isArray(o.w) && o.w.length === 3 && o.w.every((w) => str(w, 200)) &&
-  (o.n == null || (typeof o.n === "string" && o.n.length <= 600)) &&
+  (o.n == null || (typeof o.n === "string" && o.n.length <= 1500)) &&
   (o.y == null || (typeof o.y === "string" && o.y.length <= 1500));
 const fields = (v) => {
   const o = { k: v.k, d: +v.d, q: v.q, a: v.a, w: v.w.slice(0, 3), n: typeof v.n === "string" ? v.n : "" };
