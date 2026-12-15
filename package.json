@@ -1,0 +1,9 @@
+{
+  "name": "midan-almaloumat-lwaimi",
+  "description": "ميدان المعلومات: نوح اللويمي للترفيه",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@netlify/blobs": "^11.0.0"
+  }
+}

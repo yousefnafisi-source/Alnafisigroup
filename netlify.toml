@@ -1,0 +1,10 @@
+# إعدادات Netlify لموقع «ميدان المعلومات»، لا تحتاج تغيير شيء هنا.
+# public            : ملفات الموقع
+# netlify/functions : حفظ تعديلات الأسئلة في الموقع نفسه لتصل للجميع
+[build]
+  publish = "public"
+  functions = "netlify/functions"
+  command = "echo ready"
+
+[build.environment]
+  NODE_VERSION = "24"
